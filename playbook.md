@@ -138,6 +138,8 @@ Build section by section against the style spec. Use a modern stack you know (Ne
 
 [Prajwal Tomar's design-prompt thread](https://x.com/PrajwalTomar_/status/2124865857860059278) (23 November 2026) adds a choice before implementation: when the direction is unclear, compare three rough layouts for the same brief, each guided by a different reference, and pick one before building. Hold the copy and user task constant so the comparison tests the designs, not three different briefs. The thread text was checked through an [exact-ID mirror](https://teapawt.org/PrajwalTomar_/status/2124865857860059278); its model rankings and tool preferences are not requirements here.
 
+[Jaimin’s follow-up on comparing concepts in one artifact](https://x.com/jaimintf/status/2128527238291402856) (3 December 2026) suggests putting generated alternatives in one preview before choosing. Our application: if choosing between screens that behave differently, turn the rough layouts above into one private preview with the same clickable task, copy, and inputs in each variant. Reset to the same starting state on every switch, and record where a tester hesitates or cannot finish. Compare static layouts instead when only typography or hierarchy is in question. The post text was checked through an [exact-ID mirror](https://teapawt.org/jaimintf/status/2128527238291402856); the linked artifact did not load, and neither its output nor the speed claim was tested. No specific model, tool, or number of alternatives is required.
+
 ### App UI and motion workflow
 
 [Breeje Anadkat's app-building thread](https://x.com/BreejeAnadkat/status/2119040284088787421) (7 November 2026) is a useful companion to this playbook when a page includes interactive product UI or the work extends into an app.
