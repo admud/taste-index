@@ -155,6 +155,14 @@ These application checks extend the source: keep keyboard and tap alternatives f
 
 The linked post and its comparison and state images were reviewed on 8 November 2026. Creator media remains at its source; this entry does not grant reuse rights.
 
+### Give each animation a job
+
+[Harshit's motion-design article](https://x.com/oiharshit/status/2129562716805423295) (6 December 2026) starts with what movement should communicate, then asks for an order and timing plan before writing code. This builds on the interaction states above: decide which element leads and which waits, rather than moving everything together on the same curve.
+
+**Try it on one flow:** for a booking confirmation, sketch a small table with the trigger, what the user should understand, the leading element, and timing. Give the button immediate feedback; show success only once the booking actually succeeds. Treat the article's suggested 40–80 ms stagger and sub-100 ms tap feedback as starting points to test, not rules or measured outcomes. Replay with rapid taps and reduced motion. The confirmation should remain clear without motion, and a second tap should not restart the animation or submit twice.
+
+Source checked in X. The article also promotes Sapientaste; this entry captures the method, not a recommendation or install of the MCP.
+
 ### Review onboarding as a sequence
 
 [Christy Lam's app-onboarding reel](https://www.instagram.com/reel/DfdM34dpiKp/) is a process reference for the experience after a landing-page CTA. Visible sections discuss adding questions and animating screens, with examples of goal and diet-selection UI.
