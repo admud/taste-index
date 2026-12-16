@@ -180,6 +180,12 @@ This loop is where the quality comes from.
 
 Usually 3–5 loops is enough. If a page is still weak after 5, the problem is upstream: weak references, a vague job or missing proof.
 
+### Review motion by timestamp, not by rerolling
+
+[Florence’s 15 December Code2Video walkthrough](https://x.com/flxrnc/status/2132849269732159563) (paid partnership; [readable article](https://www.teapawt.org/flxrnc/article/2132849269732159563)) separates the creative brief from the render instructions and uses time-labelled stills for feedback. The [author’s demo page](https://snow-globe-five.vercel.app/) exposes film and interactive controls; playback and the tool’s claims were not independently tested.
+
+**Try it on one motion hero or short trailer:** write what viewers should understand on each beat, then lock shots that already work. Make a contact sheet with timestamps. Give one frame-specific note with an acceptance check, e.g. “at 00:04 the product label is cut off; keep it fully in frame until 00:05.” Regenerate or re-render only that shot, then compare its joins, audio timing and text-safe crop on a phone. Keep simple titles and packshots editable separately from generated footage. Use the method without requiring the author’s model or setup.
+
 ## 7. Pre-launch checks
 
 - [ ] [Taste checklist](taste-checklist.md) score is at least that of one ★★★ reference scored the same way
