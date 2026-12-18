@@ -27,22 +27,74 @@ body:has(#after:target) {background:#f7f4e8;color:#132f27}
  #after:target ~ main {grid-template-columns:1fr}
  #after:target ~ main h1 {font-size:18vw}
 }
+
+#after:target ~ header {padding:20px 5vw;font:700 14px Arial;letter-spacing:.03em;border:0}
+#after:target ~ header strong {font-size:23px;letter-spacing:-.06em}
+#after:target ~ main {padding-block:0;gap:1vw;min-height:auto;grid-template-columns: .94fr 1.06fr}
+#after:target ~ main h1 {font-size:8.65vw;letter-spacing:-.08em;line-height:.91}
+#after:target ~ main p {font-size:1.65vw;line-height:1.4}
+#after:target ~ main a {padding:17px 22px;border-radius:32px}
+#after:target ~ main a:hover {background:#a33517}
+#after:target ~ section {margin:3vw 5vw;padding:12px 0;display:flex;align-items:baseline;justify-content:space-between}
+#after:target ~ section h2 {font-size:2.7vw;letter-spacing:-.05em}
+#after:target ~ section p {font-size:1.5vw}
+#after:target ~ main .eyebrow {font:bold 12px monospace;letter-spacing:.08em;margin:0 0 20px}
+@media(max-width:700px){
+ #after:target ~ header {font-size:11px}
+ #after:target ~ main {grid-template-columns:1fr;padding:28px 5vw 0;gap:32px}
+ #after:target ~ main h1 {font-size:19vw}
+ #after:target ~ main p,#after:target ~ section p {font-size:15px}
+ #after:target ~ section {display:block;margin-top:24px}
+ #after:target ~ section h2 {font-size:24px}
+}
 </style>
 <div id="after"></div>
 <header><strong>FOLD / 07</strong><span>12–13 JUN · STUDIO 8</span></header>
 <main>
 <div>
 <h1 class="generic">Discover a world of creativity</h1>
+<div class="eyebrow specific">SINGAPORE &nbsp; / &nbsp; FREE ENTRY</div>
 <h1 class="specific">Small<br>Press Fair</h1>
 <p class="generic">Join us for an unforgettable weekend of inspiration.</p>
-<p class="specific">Meet 32 independent publishers.<br>Print your first two-colour zine. Free entry.</p>
+<p class="specific">Meet 32 independent publishers.<br>Print your first two-colour zine.</p>
 <a href="#programme" onclick="event.preventDefault();document.querySelector('section').focus()"><span class="generic">Learn more</span><span class="specific">See workshop times ↓</span></a>
 </div>
-<svg class="art" aria-hidden="true" viewBox="0 0 500 460">
-<rect width="500" height="460" fill="#fc512a"/>
-<defs><path id="leaf" d="M250 230 L252 20 Q343 40 250 230" fill="#182e26"/></defs>
-<g id="fan"></g>
-<circle cx="250" cy="230" r="43" fill="#f7f4e8"/>
+<svg class="art" aria-hidden="true" viewBox="0 0 540 510" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="grain"><feTurbulence baseFrequency=".74" numOctaves="3" stitchTiles="stitch"/></filter>
+  <filter id="drop" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="5" dy="11" stdDeviation="8" flood-opacity=".42"/></filter>
+  <linearGradient id="spine"><stop stop-color="#191105" stop-opacity=".55"/><stop offset=".025" stop-color="#fff" stop-opacity=".32"/><stop offset=".07" stop-opacity=".12"/><stop offset=".12" stop-opacity="0"/></linearGradient>
+  <path id="leaf" d="M0 0 L0 -116 Q75 -110 0 0"/>
+</defs>
+<rect width="540" height="510" fill="#e4d9ba"/>
+<g filter="url(#drop)" transform="translate(48 100) rotate(-15 131 169)">
+  <rect width="262" height="338" y="6" fill="#fff8dd"/>
+  <rect width="262" height="338" fill="#263db9"/>
+  <text textLength="234" lengthAdjust="spacingAndGlyphs" x="10" y="85" font-size="98" font-weight="bold" letter-spacing="-9" fill="#f8f0de">TYPE</text>
+  <g id="rays" transform="translate(131 206)" fill="#c6e6ff"/>
+  <rect width="262" height="338" fill="url(#spine)"/>
+</g>
+<g filter="url(#drop)" transform="translate(197 65) rotate(13 141 186)">
+  <rect width="282" height="372" y="8" fill="#f0e5cb"/>
+  <rect width="282" height="372" fill="#ff542f"/>
+  <g fill="#191c19">
+    <text x="14" y="25" font-size="11" font-weight="bold">FOLD EDITIONS</text>
+    <text x="214" y="25" font-size="11">VOL. 07</text>
+    <path stroke="#191c19" d="M14 34H268"/>
+    <text textLength="252" lengthAdjust="spacingAndGlyphs" x="11" y="119" font-size="107" font-weight="bold" letter-spacing="-9">FORM</text>
+    <g id="rings" transform="translate(142 234)"/>
+    <text x="14" y="356" font-size="11">INDEPENDENT PRINTS</text>
+    <text x="230" y="356" font-size="11">SG</text>
+  </g>
+  <rect width="282" height="372" fill="url(#spine)"/>
+</g>
+<g transform="translate(403 375) rotate(-12)" filter="url(#drop)">
+  <circle r="63" fill="#eaff69"/><circle r="56" stroke="#151918" fill="none"/>
+  <text text-anchor="middle" font-size="16" font-weight="bold" y="-23">12 + 13</text>
+  <text text-anchor="middle" font-size="36" font-weight="bold" y="10" letter-spacing="-2">JUN</text>
+  <text text-anchor="middle" font-size="12" y="32">STUDIO 8</text>
+</g>
+<rect width="540" height="510" filter="url(#grain)" opacity=".24" style="mix-blend-mode:multiply"/>
 </svg>
 </main>
 <section id="programme" tabindex="-1"><h2>Workshop times</h2><p>Saturday · 11 am — Fold an eight-page zine<br>Sunday · 2 pm — Print in two colours</p></section>
@@ -50,8 +102,16 @@ body:has(#after:target) {background:#f7f4e8;color:#132f27}
 for(let i=0;i<12;i++){
  const leaf=document.createElementNS('http://www.w3.org/2000/svg','use')
  leaf.setAttribute('href','#leaf')
- leaf.setAttribute('transform','rotate('+i*30+' 250 230)')
- document.querySelector('#fan').appendChild(leaf)
+ leaf.setAttribute('transform','rotate('+i*30+')')
+ document.querySelector('#rays').appendChild(leaf)
+ const ring=document.createElementNS('http://www.w3.org/2000/svg','ellipse')
+ ring.setAttribute('rx',104)
+ ring.setAttribute('ry',34)
+ ring.setAttribute('fill','none')
+ ring.setAttribute('stroke','#191c19')
+ ring.setAttribute('stroke-width',5)
+ ring.setAttribute('transform','rotate('+i*15+')')
+ document.querySelector('#rings').appendChild(ring)
 }
 </script>
 </html>

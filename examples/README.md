@@ -8,8 +8,8 @@ Open [poster.html](poster.html) locally. Append `#after` to its address for the 
 | ![Before at 390 pixels](before-mobile.png) | ![After at 390 pixels](after-mobile.png) |
 
 1. “Discover a world of creativity” could promote almost anything. “Small Press Fair” lets a visitor decide if the event is relevant.
-2. The new description names a concrete activity, zine printing, and gives the entry price.
+2. The description names a concrete activity, zine printing. The line above the heading gives the location and entry price.
 3. “See workshop times” predicts the heading that receives keyboard focus. The generic “Learn more” kept the destination a surprise.
-4. One repeating ink shape gives the event a recognizable poster. The narrow layout puts the action before the artwork.
+4. Two overlapping zine covers show what visitors can make. The date sticker keeps the venue and weekend together. The narrow layout puts the action before the artwork.
 
 Test in a disposable clone with Node and npm. Run `npm install --no-save --package-lock=false playwright`, then `npx playwright install chromium` and `node examples/check.mjs`. Expect six passes. This checks the headline, overflow and keyboard destination. It does not measure registrations or preference.
