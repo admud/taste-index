@@ -1,0 +1,154 @@
+[
+  {
+    "category": "Landing page & website galleries",
+    "title": "One Page Love",
+    "url": "https://onepagelove.com",
+    "description": "A gallery of one-page websites, templates and resources",
+    "rating": 3,
+    "best_for": "Clean single-page landing pages"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Godly",
+    "url": "https://godly.website",
+    "description": "\"The best design inspiration on the Internet\"",
+    "rating": 3,
+    "best_for": "Bold, high-craft, motion-heavy sites"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Land-book",
+    "url": "https://land-book.com",
+    "description": "A general website design gallery with deep filters (industry, style, typography, colour, platform)",
+    "rating": 2,
+    "best_for": "Broad search with filters"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Awwwards",
+    "url": "https://www.awwwards.com/websites/",
+    "description": "Website awards judged by a jury",
+    "rating": 3,
+    "best_for": "Award-level, experimental web design"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Saaspo",
+    "url": "https://saaspo.com",
+    "description": "A SaaS-only gallery split by page type (landing, pricing, product, about, features)",
+    "rating": 2,
+    "best_for": "SaaS and AI startup landing pages"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Lapa Ninja",
+    "url": "https://www.lapa.ninja",
+    "description": "A landing page gallery you can browse by category, colour and style",
+    "rating": 2,
+    "best_for": "Volume with categories"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Landingfolio",
+    "url": "https://www.landingfolio.com",
+    "description": "Landing page designs, templates and components",
+    "rating": 2,
+    "best_for": "Landing page sections and templates"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "SEESAW",
+    "url": "https://www.seesaw.website",
+    "description": "Web design inspiration, updated daily",
+    "rating": 2,
+    "best_for": "Fresh daily picks"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "DesignMunk",
+    "url": "https://designmunk.com",
+    "description": "Curated landing page and UI/UX inspiration",
+    "rating": 2,
+    "best_for": "Creative landing page examples"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Mobbin",
+    "url": "https://mobbin.com/sites",
+    "description": "A searchable library of app and web screenshots",
+    "rating": 1,
+    "best_for": "Finding flows and patterns, not curated taste"
+  },
+  {
+    "category": "Landing page & website galleries",
+    "title": "Dribbble",
+    "url": "https://dribbble.com",
+    "description": "A designer portfolio community",
+    "rating": 1,
+    "best_for": "Concepts (often not real, shipped sites)"
+  },
+  {
+    "category": "Niche galleries",
+    "title": "DesignforB2B",
+    "url": "https://www.designforb2b.com",
+    "description": "B2B company websites, filterable by industry, visual style and **funding stage**, with real screenshots"
+  },
+  {
+    "category": "Niche galleries",
+    "title": "Saaspo",
+    "url": "https://saaspo.com",
+    "description": "SaaS, broken down by page type ([AI SaaS](https://saaspo.com/industry/ai-saas-websites-inspiration), [dev tools](https://saaspo.com/industry/development-saas-websites-inspiration))"
+  },
+  {
+    "category": "Niche galleries",
+    "title": "One Page Love",
+    "url": "https://onepagelove.com",
+    "description": "Single-page sites and templates"
+  },
+  {
+    "category": "UI components & design systems",
+    "title": "The Component Gallery",
+    "url": "https://component.gallery",
+    "description": "A regularly updated collection of interface components drawn from real design systems, useful as a reference for anyone building UI"
+  },
+  {
+    "category": "UI components & design systems",
+    "title": "Lapa Ninja Elements",
+    "url": "https://www.lapa.ninja/elements/",
+    "description": "Landing page UI elements (heroes, footers, menus, galleries)"
+  },
+  {
+    "category": "UI components & design systems",
+    "title": "Landingfolio",
+    "url": "https://www.landingfolio.com",
+    "description": "Landing page sections and components"
+  },
+  {
+    "category": "Datasets for AI UI generation",
+    "title": "WebUI",
+    "url": "https://uimodeling.github.io/",
+    "description": "~400K web UIs captured by crawling, with screenshots and view hierarchies",
+    "license_notes": "See project"
+  },
+  {
+    "category": "Datasets for AI UI generation",
+    "title": "WebSight",
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/WebSight",
+    "description": "Synthetic pairs of screenshots and their HTML/CSS (Hugging Face)",
+    "license_notes": "CC-BY-4.0"
+  },
+  {
+    "category": "Datasets for AI UI generation",
+    "title": "Design2Code",
+    "url": "https://huggingface.co/datasets/SALT-NLP/Design2Code",
+    "description": "A benchmark of real webpages for screenshot→code evaluation",
+    "license_notes": "ODC-BY"
+  },
+  {
+    "category": "Datasets for AI UI generation",
+    "title": "Taste Labs",
+    "url": "https://tastelabs.com",
+    "description": "A commercial \"taste layer for AI\": design training data, evaluation, a Brand API, and an MCP server that searches a curated corpus of sites by aesthetic",
+    "license_notes": "Commercial"
+  }
+]

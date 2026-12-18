@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fold — a fictional print fair</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;font:16px Arial,sans-serif;color:#15181c;background:#f8f8ff}
+header,main,section {padding:3vw 5vw}
+header {display:flex;justify-content:space-between;align-items:center}
+main {text-align:center;min-height:72vh;display:grid;align-items:center;background:linear-gradient(130deg,#eeeaff,#e3f4ff)}
+h1 {font-size:clamp(32px,5vw,78px);letter-spacing:-.045em;margin:0 auto;max-width:16em}
+a {display:inline-block;background:#594bdb;color:white;border-radius:30px;padding:15px 25px;text-decoration:none;font-weight:bold}
+p {line-height:1.5;margin:20px 0 26px}
+.art,.specific {display:none}
+body:has(#after:target) {background:#f7f4e8;color:#132f27}
+#after:target ~ header {border-bottom:1px solid; padding-block:20px}
+#after:target ~ main {background:none;text-align:left;grid-template-columns:1fr 1fr;gap:4vw}
+#after:target ~ main .generic {display:none}
+#after:target ~ main .specific {display:block}
+#after:target ~ main h1 {font-size:9vw;line-height:.86;letter-spacing:-.075em}
+#after:target ~ main a {border-radius:0;background:#132f27}
+#after:target ~ main .art {display:block;width:100%}
+#after:target ~ section {border-top:1px solid}
+@media(max-width:600px) {
+ header,section,main {padding:24px;font-size:14px}
+ #after:target ~ main {grid-template-columns:1fr}
+ #after:target ~ main h1 {font-size:18vw}
+}
+</style>
+<div id="after"></div>
+<header><strong>FOLD / 07</strong><span>12–13 JUN · STUDIO 8</span></header>
+<main>
+<div>
+<h1 class="generic">Discover a world of creativity</h1>
+<h1 class="specific">Small<br>Press Fair</h1>
+<p class="generic">Join us for an unforgettable weekend of inspiration.</p>
+<p class="specific">Meet 32 independent publishers.<br>Print your first two-colour zine. Free entry.</p>
+<a href="#programme" onclick="event.preventDefault();document.querySelector('section').focus()"><span class="generic">Learn more</span><span class="specific">See workshop times ↓</span></a>
+</div>
+<svg class="art" aria-hidden="true" viewBox="0 0 500 460">
+<rect width="500" height="460" fill="#fc512a"/>
+<defs><path id="leaf" d="M250 230 L252 20 Q343 40 250 230" fill="#182e26"/></defs>
+<g id="fan"></g>
+<circle cx="250" cy="230" r="43" fill="#f7f4e8"/>
+</svg>
+</main>
+<section id="programme" tabindex="-1"><h2>Workshop times</h2><p>Saturday · 11 am — Fold an eight-page zine<br>Sunday · 2 pm — Print in two colours</p></section>
+<script>
+for(let i=0;i<12;i++){
+ const leaf=document.createElementNS('http://www.w3.org/2000/svg','use')
+ leaf.setAttribute('href','#leaf')
+ leaf.setAttribute('transform','rotate('+i*30+' 250 230)')
+ document.querySelector('#fan').appendChild(leaf)
+}
+</script>
+</html>

@@ -1,6 +1,24 @@
-# Taste Index — Best Landing Page & Web Design Inspiration Galleries (2026)
+# Taste Index — Landing page design references and critiques
 
-> **A curated, opinionated index of the best landing page inspiration sites, web design galleries, UI component references, and design datasets for training or evaluating AI UI generation — rated by how well each one filters for taste. It also includes a [playbook](playbook.md), [AI prompts](prompts/) and a [taste checklist](taste-checklist.md) for turning those references into a beautiful landing page.**
+Find a reference, write a brief and review what your AI builder produced. Start with this fictional print fair.
+
+| Before · What is the event? | After · The event and next action are clear |
+|---|---|
+| ![Generic invitation with Learn more](examples/before.png) | ![Small Press Fair with a workshop schedule link](examples/after.png) |
+
+[See the mobile comparison and source](examples/README.md) · [Use the checklist](taste-checklist.md) · [Browse the JSON index](index.json)
+
+## Install the design review skill
+
+Review the [skill instructions](skills/taste-index/SKILL.md), then run this from your project with Node.js installed.
+
+```sh
+npx skills add admud/taste-index --skill taste-index --agent claude-code codex
+```
+
+Ask your agent to “Use taste-index to review my landing page at phone and desktop widths. Score what you can see and give me two fixes I can test.”
+
+For a worked test, see [AI Builder Playbook](https://github.com/admud/ai-builder-playbook). More from [Mud AI Builder](https://github.com/admud/mudaibuilder).
 
 *Last updated: December 2026 · Maintained by [@admud](https://github.com/admud) · [CC0 licensed](LICENSE) · PRs welcome*
 
