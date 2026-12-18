@@ -1,6 +1,6 @@
 # Taste Index — Landing page design references and critiques
 
-Find a reference, write a brief and review what your AI builder produced. Start with this fictional print fair.
+Can visitors tell what you offer and where to click? Compare these two versions of a fictional print fair.
 
 | Before · What is the event? | After · The event and next action are clear |
 |---|---|
@@ -10,7 +10,7 @@ Find a reference, write a brief and review what your AI builder produced. Start 
 
 ## Install the design review skill
 
-Review the [skill instructions](skills/taste-index/SKILL.md), then run this from your project with Node.js installed.
+[See the scoring rubric](skills/taste-index/SKILL.md) for hierarchy, typography, spacing, specificity and consistency.
 
 ```sh
 npx skills add admud/taste-index --skill taste-index --agent claude-code codex
@@ -18,7 +18,7 @@ npx skills add admud/taste-index --skill taste-index --agent claude-code codex
 
 Ask your agent to “Use taste-index to review my landing page at phone and desktop widths. Score what you can see and give me two fixes I can test.”
 
-For a worked test, see [AI Builder Playbook](https://github.com/admud/ai-builder-playbook). More from [Mud AI Builder](https://github.com/admud/mudaibuilder).
+For PR verification, see [AI Builder Playbook](https://github.com/admud/ai-builder-playbook). More from [Mud AI Builder](https://github.com/admud/mudaibuilder).
 
 *Last updated: December 2026 · Maintained by [@admud](https://github.com/admud) · [X @md_argv](https://x.com/md_argv) · [LinkedIn](https://www.linkedin.com/in/mudddahlan/) · [CC0 licensed](LICENSE) · PRs welcome*
 
