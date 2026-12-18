@@ -1,6 +1,8 @@
-# ![Taste Index — Design references](assets/social-cover-v2.gif)
+# Taste Index: Best Landing Page & Web Design Inspiration Galleries, AI Prompts and a Taste Checklist (2026)
 
-Find landing pages worth studying. Use the checklist to see where your own design loses clarity.
+![Taste Index — Design references](assets/social-cover-v2.gif)
+
+> **A curated, opinionated index of the best landing page inspiration sites, web design galleries, UI component references and design datasets for AI UI generation, rated by how well each one filters for taste.** It also includes a [playbook](playbook.md), [AI prompts](prompts/), a [taste checklist](taste-checklist.md) and an installable design-review skill for turning those references into a beautiful landing page.
 
 [Find a gallery](#landing-page--website-galleries) · [Review a page](taste-checklist.md) · [Compare designs](examples/README.md)
 
@@ -8,29 +10,19 @@ Find landing pages worth studying. Use the checklist to see where your own desig
 
 “Discover a world of creativity” hides the event. “Small Press Fair” tells visitors what they’ll find.
 
-<details>
-<summary>Install the design critique skill</summary>
-
-[See the scoring rubric](skills/taste-index/SKILL.md) for hierarchy, typography, spacing, specificity and consistency.
-
-```sh
-npx skills add admud/taste-index --skill taste-index --agent claude-code codex
-```
-
-Ask your agent to “Use taste-index to review my landing page at phone and desktop widths. Score what you can see and give me two fixes I can test.”
-
-</details>
-
-<details>
-<summary>See the print fair before and after</summary>
-
 | Before · What is the event? | After · The event and next action are clear |
 |---|---|
 | ![Generic invitation with Learn more](examples/before.png) | ![Small Press Fair with a workshop schedule link](examples/after.png) |
 
 [See the mobile comparison and source](examples/README.md) · [Use the checklist](taste-checklist.md) · [Browse the JSON index](index.json)
 
-</details>
+**Review your own page with an AI agent:**
+
+```sh
+npx skills add admud/taste-index --skill taste-index --agent claude-code codex
+```
+
+Then ask your agent to “Use taste-index to review my landing page at phone and desktop widths. Score what you can see and give me two fixes I can test.” [See the scoring rubric](skills/taste-index/SKILL.md) for hierarchy, typography, spacing, specificity and consistency.
 
 For PR verification, see [AI Builder Playbook](https://github.com/admud/ai-builder-playbook). More from [Mud AI Builder](https://github.com/admud/mudaibuilder).
 
