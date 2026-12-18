@@ -1,4 +1,4 @@
-# ![Taste Index — Design references](assets/cover.gif)
+# ![Taste Index — Design references](assets/social-cover-v2.gif)
 
 Find landing pages worth studying. Use the checklist to see where your own design loses clarity.
 
