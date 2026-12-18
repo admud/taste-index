@@ -1,0 +1,12 @@
+{
+  "name": "taste-index",
+  "version": "0.1.0",
+  "description": "Capture desktop and mobile evidence for a landing page design review",
+  "license": "CC0-1.0",
+  "repository": "github:admud/taste-index",
+  "bin": {"taste-index": "cli/audit.mjs"},
+  "files": ["cli"],
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test test/*.test.mjs"},
+  "dependencies": {"playwright": "1.63.0"}
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste Index · Review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ffede7;color:#431222;font:16px/1.5 system-ui}
+main{max-width:1300px;margin:auto;padding:3vw}h1{font:italic 58px Georgia;margin:0}
+#pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:24px}
+article{background:#fffaf7;padding:20px;border-top:4px solid #ac352f}
+figure{margin:0}img{width:100%;display:block;border:1px solid #ecd5ce}a{color:inherit}
+nav{display:flex;gap:8px;margin:20px 0}button,select{padding:9px;font:inherit;color:inherit;background:white;border:1px solid}
+button[aria-pressed=true]{background:#431222;color:white}label{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #ead8d0;padding:10px 0}
+small{display:block}output{font-weight:bold}h2{margin-top:0}li{font-size:14px}
+</style>
+<main><h1>Taste Index</h1>
+<p>Compare the first screen. Inspect the capture before scoring. Layout checks and editorial scores are independent.</p>
+<nav><button aria-pressed="true">Desktop</button><button aria-pressed="false">Mobile</button></nav>
+<div id="pages"></div><p>Score visible evidence only. Unknown dimensions are excluded. Print to PDF to keep your ratings.</p></main>
+<script src="checks.js"></script>
+<script>
+const dimensions = {
+ Hierarchy:'Can you identify the offer and next action?',
+ Typography:'Is the text readable without awkward breaks?',
+ Spacing:'Do gaps group related items?',
+ Specificity:'Does the page feel particular to this offer?',
+ Consistency:'Do repeated controls and labels agree?'
+}
+for (const item of results) {
+ const card = document.createElement('article')
+ card.dataset.width = item.width
+ card.innerHTML = `<h2>${results.length===2?'Preview':item.variant?'After':'Before'} · ${item.width}px</h2>
+ <figure><a href="${item.file}"><img alt="Open full capture" src="${item.file}"></a></figure>
+ <h3>Layout checks</h3><ul>${Object.entries(item.checks).map(([label,ok])=>'<li>'+(ok?'Pass':'Review')+' · '+label+'</li>').join('')}</ul>
+ <h3>Editorial score · <output aria-live="polite">Unrated</output></h3>
+ ${Object.entries(dimensions).map(([name,hint])=>`<label><span>${name}<small>${hint}</small></span><select><option value="">Unknown</option><option value="0">0 · Obstacle</option><option value="1">1 · Partial</option><option value="2">2 · Clear</option></select></label>`).join('')}`
+ card.onchange=()=>{
+   const ratings=[...card.querySelectorAll('select')].filter(x=>x.value!=='')
+   card.querySelector('output').value=ratings.length?ratings.reduce((a,x)=>a+Number(x.value),0)+' / '+2*ratings.length:'Unrated'
+ }
+ document.querySelector('#pages').append(card)
+}
+const buttons=document.querySelectorAll('button')
+buttons.forEach((button,i)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+ document.querySelectorAll('article').forEach(card=>card.hidden=Number(card.dataset.width)!==[1440,390][i])
+})
+buttons[0].click()
+</script></html>

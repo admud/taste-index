@@ -4,6 +4,19 @@ Find landing pages worth studying. Use the checklist to see where your own desig
 
 [Find a gallery](#landing-page--website-galleries) · [Review a page](taste-checklist.md) · [Compare designs](examples/README.md)
 
+## Audit a landing page
+
+Capture phone and desktop views, check the layout and score the design in a local report. Use Node.js 22 and a trusted page.
+
+```sh
+npx playwright@1.63.0 install chromium
+npx github:admud/taste-index audit https://example.com
+```
+
+Open `taste-report/index.html`. For a side-by-side review add `--compare https://example.org --out taste-report-2`. Use a new folder for each run. Keep private screenshots out of version control.
+
+The four automatic checks cover overflow, a main landmark, a visible H1 and a labelled action. You rate the five design dimensions yourself. Unknowns are excluded. The report makes no conversion or accessibility guarantee.
+
 ## What makes a headline work?
 
 “Discover a world of creativity” hides the event. “Small Press Fair” tells visitors what they’ll find.
