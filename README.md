@@ -13,7 +13,7 @@ npx playwright@1.63.0 install chromium
 npx github:admud/taste-index audit https://example.com
 ```
 
-Open `taste-report/index.html`. For a side-by-side review add `--compare https://example.org --out taste-report-2`. Use a new folder for each run. Keep private screenshots out of version control.
+Open `taste-report/index.html` or [see a worked comparison](examples/README.md#compare-the-two-versions-with-the-cli). For a side-by-side review add `--compare https://example.org --out taste-report-2`. Use a new folder for each run. Keep private screenshots out of version control.
 
 The four automatic checks cover overflow, a main landmark, a visible H1 and a labelled action. You rate the five design dimensions yourself. Unknowns are excluded. The report makes no conversion or accessibility guarantee.
 
