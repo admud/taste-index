@@ -20,7 +20,7 @@ Ask your agent to “Use taste-index to review my landing page at phone and desk
 
 For a worked test, see [AI Builder Playbook](https://github.com/admud/ai-builder-playbook). More from [Mud AI Builder](https://github.com/admud/mudaibuilder).
 
-*Last updated: December 2026 · Maintained by [@admud](https://github.com/admud) · [CC0 licensed](LICENSE) · PRs welcome*
+*Last updated: December 2026 · Maintained by [@admud](https://github.com/admud) · [X @md_argv](https://x.com/md_argv) · [LinkedIn](https://www.linkedin.com/in/mudddahlan/) · [CC0 licensed](LICENSE) · PRs welcome*
 
 ## TL;DR
 
