@@ -81,6 +81,18 @@ If not, fix this first. Nothing else on the list matters until it passes.
 - [ ] **The visual explains the product**, not just decorates it.
 - [ ] **Nothing competes with the headline** for attention.
 
+### Local service example
+
+Cover the logo and ask a first-time visitor three questions. What can I book? Is it near me? What happens when I tap?
+
+| Element | Vague | Specific |
+|---|---|---|
+| Heading | Look your best | Haircuts and colour in Tiong Bahru |
+| Primary action | Get started | Call to book |
+| Secondary action | Learn more | Get directions |
+
+This is fictional copy. Use the actual service area and match the verb to the destination. If a form only requests a slot, say “Request a time”. Check the link target without placing a call or sending an enquiry.
+
 ## Social proof
 
 - [ ] **Real logos, real names, real faces.** No placeholder testimonials.

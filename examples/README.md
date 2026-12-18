@@ -12,4 +12,4 @@ Open [poster.html](poster.html) locally. Append `#after` to its address for the 
 3. “See workshop times” predicts the heading that receives keyboard focus. The generic “Learn more” kept the destination a surprise.
 4. Two overlapping zine covers show what visitors can make. The date sticker keeps the venue and weekend together. The narrow layout puts the action before the artwork.
 
-Test in a disposable clone with Node and npm. Run `npm install --no-save --package-lock=false playwright`, then `npx playwright install chromium` and `node examples/check.mjs`. Expect six passes. This checks the headline, overflow and keyboard destination. It does not measure registrations or preference.
+Test in a disposable clone with Node and npm. Run `npm install --no-save --package-lock=false playwright`, then `npx playwright install chromium` and `node examples/check.mjs`. Expect six passes. This checks the main landmark, visible headline, overflow and keyboard destination. It does not measure registrations or preference.
