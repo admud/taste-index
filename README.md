@@ -1,6 +1,8 @@
-# ![Taste Index — Design references](assets/social-cover-v2.gif)
+# Taste Index — Web Design Inspiration & AI Design Tools
 
-Find landing pages worth studying. Use the checklist to see where your own design loses clarity.
+![Taste Index — Design references](assets/social-cover-v2.gif)
+
+Curated website inspiration, design references, [AI prompts](prompts/) and a [free landing page audit tool](#audit-a-landing-page).
 
 [Find a gallery](#landing-page--website-galleries) · [Review a page](taste-checklist.md) · [Compare designs](examples/README.md)
 
