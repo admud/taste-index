@@ -5,6 +5,8 @@ description: Critique a landing page or compare designs using visible evidence, 
 
 Start from the intended audience, primary task and available screenshot or local build. If only code is supplied, separate inferred issues from observed behavior. Avoid scoring anything you cannot inspect.
 
+When reviewing copy alone, describe what a label promises. Never claim where an unseen link goes or whether booking works. Make proposed wording conditional on the verified destination.
+
 For each dimension give 0 for a specific obstacle, 1 for partial success or 2 for a clear pass. Cite an element, viewport and consequence. Mark missing evidence unknown and exclude it from the denominator.
 
 - Hierarchy — can a reader identify the offer and next action in order?
