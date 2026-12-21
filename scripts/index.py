@@ -27,6 +27,8 @@ for line in (root / "README.md").read_text(encoding="utf-8").splitlines():
         if section == "Landing page & website galleries":
             records[-1].update(rating=cells[2].count("★"), best_for=cells[5])
         if section == "Datasets for AI UI generation":
+            if len(cells) < 3 or not cells[2]:
+                raise SystemExit(f"Dataset {name!r} must include license notes in README.md")
             records[-1]["license_notes"] = cells[2]
 
 keys = [row.get("id") or (row["category"], row["url"]) for row in records]
