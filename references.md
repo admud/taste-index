@@ -14,6 +14,8 @@
 | [Florence: design tooling roundup](https://x.com/flxrnc/status/2123859460233793601) | Give agents a visual spec with [DESIGN.md](https://github.com/google-labs-code/design.md), critique the result with [Impeccable](https://github.com/pbakaus/impeccable), and generate contrast-aware palettes with [Leonardo](https://github.com/adobe/leonardo). | [Match the reference to the job](playbook.md#match-the-reference-to-the-job). Test one page before adding tools to a workflow. |
 | [Ibelick: `extract-taste`](https://x.com/Ibelick/status/2128766346716500384) | Turn one visual reference into an editable study canvas: measured type and colour where available, layout proportions, and one interaction rebuilt in code. | Pick one landing-page section. Record what you measured versus inferred, then build a new variant with your own copy, assets and brand tokens. Compare desktop and mobile before adopting the rule. |
 
+| [Editorial reference board](editorial-reference-board.md) | Compare editorial hierarchy, discovery, article art and explanatory motion as one publishing workflow. | [Match the reference to the job](playbook.md#match-the-reference-to-the-job). Start with a lead story, a Just In rail and one source-linked explainer. |
+
 ## Caveats
 
 - **Tools are referenced, not endorsed.** Linked tools and workflows were checked against their authors' own descriptions; their output quality was not independently tested. Try one on a single page before adding it to your workflow.
