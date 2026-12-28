@@ -14,6 +14,8 @@
 | [Florence: design tooling roundup](https://x.com/flxrnc/status/2123859460233793601) | Give agents a visual spec with [DESIGN.md](https://github.com/google-labs-code/design.md), critique the result with [Impeccable](https://github.com/pbakaus/impeccable), and generate contrast-aware palettes with [Leonardo](https://github.com/adobe/leonardo). | [Match the reference to the job](playbook.md#match-the-reference-to-the-job). Test one page before adding tools to a workflow. |
 | [Ibelick: `extract-taste`](https://x.com/Ibelick/status/2128766346716500384) | Turn one visual reference into an editable study canvas: measured type and colour where available, layout proportions, and one interaction rebuilt in code. | Pick one landing-page section. Record what you measured versus inferred, then build a new variant with your own copy, assets and brand tokens. Compare desktop and mobile before adopting the rule. |
 
+| [Relate Studio: Jupiter Onchain Media](https://contra.com/p/7Q6obUrL-branding-for-jupiter-onchain-media-we) | An editorial sub-brand keeps its parent identity; one flexible graphic system can dress a hero, a section or a share card without redesigning each surface. | [Apply the playbook](playbook.md#match-the-reference-to-the-job). Use one original motif across a publication’s lead story and social cards. Test the headline without the art; the story should still lead. |
+
 ## Caveats
 
 - **Tools are referenced, not endorsed.** Linked tools and workflows were checked against their authors' own descriptions; their output quality was not independently tested. Try one on a single page before adding it to your workflow.
