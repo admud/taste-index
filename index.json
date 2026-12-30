@@ -73,6 +73,14 @@
   },
   {
     "category": "Landing page & website galleries",
+    "title": "Refto Explore",
+    "url": "https://refto.one/explore",
+    "description": "Website screenshots sorted by category, style and page section",
+    "rating": 2,
+    "best_for": "Comparing one section, such as heroes or pricing, across real sites"
+  },
+  {
+    "category": "Landing page & website galleries",
     "title": "Mobbin",
     "url": "https://mobbin.com/sites",
     "description": "A searchable library of app and web screenshots",
