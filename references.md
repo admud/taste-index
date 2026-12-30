@@ -1,6 +1,6 @@
 # Project and Process References
 
-> **Individual posts, teardowns and resource roundups from designers and builders, each paired with the step of the [playbook](playbook.md) where it applies.** These are single references, not gallery rankings, so the taste-filter rating from the [main index](README.md) does not apply.
+> **Individual posts, teardowns, resource roundups and curated reference boards from designers and builders, each paired with the step of the [playbook](playbook.md) where it applies.** These are study references, not gallery rankings, so the taste-filter rating from the [main index](README.md) does not apply.
 
 | Reference | What to study | Apply it |
 |---|---|---|
@@ -16,6 +16,7 @@
 | [Mapo Studio: embedded design partner for AI and B2B teams](https://mapo.studio/) | How a studio makes an ongoing partnership tangible: a defined audience, work examples, client testimony, team routines and public pricing. | [Match the reference to the job](playbook.md#match-the-reference-to-the-job). Build an original partner page around one shipped workflow, the weekly collaboration rhythm and a clear starting scope. Use your own copy, assets and verified proof. |
 | [Relate Studio: Enoki by Mysten Labs](https://me.muz.li/relate/website-for-enoki-by-mysten-labs) | The studio describes using a distinct Rive interaction for each feature so motion can explain the feature instead of decorating the entire page. | [Apply the playbook](playbook.md#give-each-animation-a-job). Make one technical explainer interactive. Keep its labels and takeaway intact with motion off; check touch and keyboard behavior. |
 | [Relate Studio: Jupiter Onchain Media](https://contra.com/p/7Q6obUrL-branding-for-jupiter-onchain-media-we) | A brand system for an editorial sub-brand uses a flexible graphic language across hero and background treatments. | [Apply the playbook](playbook.md#match-the-reference-to-the-job). Use one original motif across a publication’s lead story and social cards. Test the headline without the art; the story should still lead. |
+| [Editorial reference board](editorial-reference-board.md) | Compare editorial hierarchy, discovery, article art and explanatory motion as one publishing workflow. | [Match the reference to the job](playbook.md#match-the-reference-to-the-job). Start with a lead story, a Just In rail and one source-linked explainer. |
 
 ## Caveats
 
