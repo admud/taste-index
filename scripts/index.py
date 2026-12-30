@@ -23,12 +23,12 @@ for line in (root / "README.md").read_text(encoding="utf-8").splitlines():
         records.append(dict(id=cells[0], title=name, path=path, outcome=cells[2], tools=cells[3]))
     elif match := re.fullmatch(r"\[(.+?)\]\((https?://.+?)\)", cells[0]):
         name, url = match.groups()
+        if section == "Datasets for AI UI generation" and (len(cells) < 3 or not cells[2]):
+            raise SystemExit(f"Dataset {name!r} must include license notes in README.md")
         records.append(dict(category=section, title=name, url=url, description=cells[1]))
         if section == "Landing page & website galleries":
             records[-1].update(rating=cells[2].count("★"), best_for=cells[5])
         if section == "Datasets for AI UI generation":
-            if len(cells) < 3 or not cells[2]:
-                raise SystemExit(f"Dataset {name!r} must include license notes in README.md")
             records[-1]["license_notes"] = cells[2]
 
 keys = [row.get("id") or (row["category"], row["url"]) for row in records]
