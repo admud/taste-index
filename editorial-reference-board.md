@@ -5,7 +5,7 @@ A field guide for a tech publication, not a list of SaaS homepages. These are or
 ## What it could look like
 
 ```text
-ARUS WIRE         AI · Electronics · Southeast Asia             FOLLOW
+EDITORIAL WIRE    AI · Electronics · Southeast Asia             FOLLOW
 ─────────────────────────────────────────────────────────────────────────
 LEAD STORY                               JUST IN
 [One original graphic]                   16:40  Singapore  [headline]

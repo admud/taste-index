@@ -1,6 +1,6 @@
 # Project and Process References
 
-> **Individual posts, teardowns and resource roundups from designers and builders, each paired with the step of the [playbook](playbook.md) where it applies.** These are single references, not gallery rankings, so the taste-filter rating from the [main index](README.md) does not apply.
+> **Individual posts, teardowns, resource roundups and curated reference boards from designers and builders, each paired with the step of the [playbook](playbook.md) where it applies.** These are study references, not gallery rankings, so the taste-filter rating from the [main index](README.md) does not apply.
 
 | Reference | What to study | Apply it |
 |---|---|---|
@@ -13,7 +13,6 @@
 | [Viktor Oddy: design-resource roundup](https://x.com/viktoroddy/status/2123023905657172208) | Choose references by task: galleries, motion, typography, colour and icons. Land-book and Godly are already indexed above; the roundup also points to [60fps](https://60fps.design), [Fontshare](https://fontshare.com) and [Lucide](https://lucide.dev). | [Match the reference to the job](playbook.md#match-the-reference-to-the-job) |
 | [Florence: design tooling roundup](https://x.com/flxrnc/status/2123859460233793601) | Give agents a visual spec with [DESIGN.md](https://github.com/google-labs-code/design.md), critique the result with [Impeccable](https://github.com/pbakaus/impeccable), and generate contrast-aware palettes with [Leonardo](https://github.com/adobe/leonardo). | [Match the reference to the job](playbook.md#match-the-reference-to-the-job). Test one page before adding tools to a workflow. |
 | [Ibelick: `extract-taste`](https://x.com/Ibelick/status/2128766346716500384) | Turn one visual reference into an editable study canvas: measured type and colour where available, layout proportions, and one interaction rebuilt in code. | Pick one landing-page section. Record what you measured versus inferred, then build a new variant with your own copy, assets and brand tokens. Compare desktop and mobile before adopting the rule. |
-
 | [Editorial reference board](editorial-reference-board.md) | Compare editorial hierarchy, discovery, article art and explanatory motion as one publishing workflow. | [Match the reference to the job](playbook.md#match-the-reference-to-the-job). Start with a lead story, a Just In rail and one source-linked explainer. |
 
 ## Caveats
