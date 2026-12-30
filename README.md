@@ -99,6 +99,7 @@ For PR verification, see [AI Builder Playbook](https://github.com/admud/ai-build
 | [Landingfolio](https://www.landingfolio.com) | Landing page designs, templates and components | ★★☆ | Large | Free / paid | Landing page sections and templates |
 | [SEESAW](https://www.seesaw.website) | Web design inspiration, updated daily | ★★☆ | Growing | Free | Fresh daily picks |
 | [DesignMunk](https://designmunk.com) | Curated landing page and UI/UX inspiration | ★★☆ | — | Free | Creative landing page examples |
+| [Refto Explore](https://refto.one/explore) | Website screenshots sorted by category, style and page section | ★★☆ | ~480+ sites | Free | Comparing one section, such as heroes or pricing, across real sites |
 | [Mobbin](https://mobbin.com/sites) | A searchable library of app and web screenshots | ★☆☆ | 400,000+ screenshots | Paid | Finding flows and patterns, not curated taste |
 | [Dribbble](https://dribbble.com) | A designer portfolio community | ★☆☆ | Huge | Free | Concepts (often not real, shipped sites) |
 
